@@ -1,0 +1,9 @@
+project: savantenvs/libpostal
+target: fuzz_near_dupe
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_near_dupe/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_near_dupe
+    libfuzzer: true
+    timeout: 10

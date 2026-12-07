@@ -1,0 +1,9 @@
+project: savantenvs/libpostal
+target: fuzz_classify
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_classify/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_classify
+    libfuzzer: true
+    timeout: 10

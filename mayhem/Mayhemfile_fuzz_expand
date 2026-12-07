@@ -1,0 +1,9 @@
+project: savantenvs/libpostal
+target: fuzz_expand
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_expand/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_expand
+    libfuzzer: true
+    timeout: 10
